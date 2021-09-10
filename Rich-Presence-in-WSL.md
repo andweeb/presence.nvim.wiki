@@ -58,3 +58,5 @@ Microsoft unfortunately hasn't been exactly forthcoming regarding the state of `
 * [AF_UNIX abstract on Windows do not work](https://github.com/microsoft/WSL/issues/4240)
 
 If you have any ideas on a solution or a workaround, please feel free to create an issue or pull request or message [droob#1322](https://discordapp.com/users/241953146232897550) on Discord!
+
+Edit: According to @takase1121 in [this issue](https://github.com/andweeb/presence.nvim/issues/36) using the instructions for WSL 1 may work for WSL 2, but, as this has not been thoroughly tested, WSL 2 support is still not yet explicitly supported. If presence.nvim works for you on WSL 2 and you'd like to help out, message [droob#1322](https://discordapp.com/users/241953146232897550) on Discord!
